@@ -1,0 +1,8 @@
+submission: 01a217ea-58f5-719b-82f4-be85abc5ecaa
+competition: best-national-statistics-site-20261126-0539
+title: Statistik Indonesia
+commit: 5a16a9454e8d4b48f38025150d1b07d2957abc0f
+source bundle sha256: 8a0766432ddb58117eb6642f31cf3857d7e5a157e3fe05078e97b12e03d0af79
+receipt server time: 2026-11-26T12:52:43.883Z
+claim code: AF-KWVTE-27AQ0-Q05PX-5V8X8
+wallet: GuDvetX74pFWztePSSoumXTDuSVkGhFR6aJFTZ7vFjBn
