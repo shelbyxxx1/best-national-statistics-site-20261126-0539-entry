@@ -1,0 +1,7 @@
+{
+  "name": "statistik-indonesia",
+  "private": true,
+  "type": "module",
+  "description": "An independent, offline national statistics portrait of Indonesia",
+  "engines": { "node": ">=22.18" }
+}

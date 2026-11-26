@@ -1,0 +1,45 @@
+{
+  "networkSyntaxMatches": 0,
+  "externalFontOrMediaReferences": 0,
+  "appFiles": 7,
+  "appBytes": 66356,
+  "firstLoadGzipBytes": 18813,
+  "verifiedSeries": 5,
+  "screenshots": [
+    {
+      "file": "1-cover.jpg",
+      "bytes": 117270,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "2-economy.jpg",
+      "bytes": 114993,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "3-provinces.jpg",
+      "bytes": 108714,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "4-phone.jpg",
+      "bytes": 52322,
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "dossierBytes": 593909,
+  "dossierKeys": [
+    "cover",
+    "images",
+    "schema",
+    "text"
+  ],
+  "dossierMatchesLibrary": true,
+  "repeatedOutputIdentical": true,
+  "outputSha256": "5bdc17be340c09f68da7926e940625ba6cae6030bc7675af520863aaa6e3660c",
+  "handInRuntimeMilliseconds": 369
+}

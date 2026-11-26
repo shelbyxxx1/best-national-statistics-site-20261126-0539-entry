@@ -1,0 +1,155 @@
+{
+  "routes": [
+    {
+      "route": "#/",
+      "title": "Indonesia in Numbers",
+      "sourceLabels": 6,
+      "overflow": false,
+      "textLength": 1993
+    },
+    {
+      "route": "#/population",
+      "title": "A nation of people",
+      "sourceLabels": 6,
+      "overflow": false,
+      "textLength": 1181
+    },
+    {
+      "route": "#/economy",
+      "title": "The economy, in perspective",
+      "sourceLabels": 3,
+      "overflow": false,
+      "textLength": 1572
+    },
+    {
+      "route": "#/employment",
+      "title": "Work & opportunity",
+      "sourceLabels": 5,
+      "overflow": false,
+      "textLength": 1357
+    },
+    {
+      "route": "#/poverty",
+      "title": "Progress, measured in lives",
+      "sourceLabels": 7,
+      "overflow": false,
+      "textLength": 1282
+    },
+    {
+      "route": "#/provinces",
+      "title": "A closer look at the provinces",
+      "sourceLabels": 10,
+      "overflow": false,
+      "textLength": 1292
+    },
+    {
+      "route": "#/about",
+      "title": "Clear numbers. Clear provenance.",
+      "sourceLabels": 9,
+      "overflow": false,
+      "textLength": 3221
+    }
+  ],
+  "controls": {
+    "search": "java filters 10 rows to 3",
+    "sort": "All 5 headers toggle ascending/descending; numeric and alphabetical order verified",
+    "tooltip": "2024 · 5.03% · Source: BPS, 2024",
+    "keyboardTooltip": "First point focus displays −2.07%",
+    "barTooltip": "2024 · 281.6m · Source: BPS, 2024",
+    "povertyPeriod": "September is included in the exact-value tooltip",
+    "mobileMenu": "Opens, navigates and collapses",
+    "phoneTable": "Table scrolls without page overflow; all routes checked at 390px"
+  },
+  "screenshots": [
+    {
+      "file": "1-cover.jpg",
+      "width": 1280,
+      "height": 800,
+      "ready": true,
+      "layout": {
+        ".home-hero": {
+          "top": 107,
+          "bottom": 283
+        },
+        ".home-metrics": {
+          "top": 283,
+          "bottom": 426
+        },
+        ".chart-grid": {
+          "top": 490,
+          "bottom": 797
+        },
+        ".province-panel": null,
+        ".reading-note": null
+      }
+    },
+    {
+      "file": "2-economy.jpg",
+      "width": 1280,
+      "height": 800,
+      "ready": true,
+      "layout": {
+        ".home-hero": null,
+        ".home-metrics": null,
+        ".chart-grid": {
+          "top": 402,
+          "bottom": 657
+        },
+        ".province-panel": null,
+        ".reading-note": {
+          "top": 675,
+          "bottom": 794
+        }
+      }
+    },
+    {
+      "file": "3-provinces.jpg",
+      "width": 1280,
+      "height": 800,
+      "ready": true,
+      "layout": {
+        ".home-hero": null,
+        ".home-metrics": null,
+        ".chart-grid": null,
+        ".province-panel": {
+          "top": 305,
+          "bottom": 795
+        },
+        ".reading-note": null
+      }
+    },
+    {
+      "file": "4-phone.jpg",
+      "width": 390,
+      "height": 844,
+      "ready": true,
+      "layout": {
+        ".home-hero": {
+          "top": 98,
+          "bottom": 295
+        },
+        ".home-metrics": {
+          "top": 295,
+          "bottom": 822
+        },
+        ".chart-grid": {
+          "top": 885,
+          "bottom": 1348
+        },
+        ".province-panel": null,
+        ".reading-note": null
+      }
+    }
+  ],
+  "consoleErrors": 0,
+  "externalRequests": [],
+  "localFiles": [
+    "http://localhost:8080/",
+    "http://localhost:8080/style.css",
+    "http://localhost:8080/main.js",
+    "http://localhost:8080/router.js",
+    "http://localhost:8080/views.js",
+    "http://localhost:8080/data.js",
+    "http://localhost:8080/charts.js"
+  ]
+}
